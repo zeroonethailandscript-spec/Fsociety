@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>FSOCIETY</title>
+
+<style>
+
+body{
+background:black;
+color:#00ff00;
+font-family:monospace;
+text-align:center;
+}
+
+h1{
+font-size:60px;
+margin-top:200px;
+}
+
+button{
+padding:20px 50px;
+font-size:25px;
+background:black;
+color:#00ff00;
+border:2px solid #00ff00;
+cursor:pointer;
+}
+
+#video{
+display:none;
+margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>FSOCIETY</h1>
+
+<button onclick="playVideo()">ENTER</button>
+
+<div id="video">
+
+<iframe width="800" height="450"
+src="https://www.youtube.com/embed/z-3Cnrqe_uA"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<script>
+
+function playVideo(){
+
+document.getElementById("video").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
